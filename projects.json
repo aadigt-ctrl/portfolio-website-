@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "subtitle": "Full-Stack Web App",
+      "category": "fullstack",
+      "description": "A comprehensive e-commerce solution built with MERN stack featuring product catalog, shopping cart, user authentication, and payment integration.",
+      "icon": "fas fa-shopping-cart",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "subtitle": "React + Firebase",
+      "category": "frontend",
+      "description": "A real-time collaborative task management application with features like task creation, assignments, notifications, and progress tracking.",
+      "icon": "fas fa-tasks",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "title": "Analytics Dashboard",
+      "subtitle": "Data Visualization",
+      "category": "fullstack",
+      "description": "An interactive analytics dashboard displaying real-time data with charts, graphs, and comprehensive reporting capabilities.",
+      "icon": "fas fa-chart-bar",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "title": "Social Chat Platform",
+      "subtitle": "Real-Time Communication",
+      "category": "backend",
+      "description": "A feature-rich social chat application with real-time messaging, user profiles, group chats, and media sharing capabilities.",
+      "icon": "fas fa-comments",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "title": "Code Editor",
+      "subtitle": "Web IDE",
+      "category": "frontend",
+      "description": "A browser-based code editor with syntax highlighting, multiple language support, real-time code execution, and collaborative editing features.",
+      "icon": "fas fa-code",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "title": "Travel Planner",
+      "subtitle": "Trip Planning App",
+      "category": "fullstack",
+      "description": "A comprehensive travel planning application with itinerary management, location recommendations, budget tracking, and social sharing features.",
+      "icon": "fas fa-globe",
+      "link": "#"
+    }
+  ]
+}

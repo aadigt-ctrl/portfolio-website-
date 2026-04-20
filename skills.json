@@ -1,0 +1,88 @@
+{
+  "skills": [
+    {
+      "id": 1,
+      "name": "React.js",
+      "category": "frontend",
+      "icon": "fab fa-react",
+      "level": "Advanced"
+    },
+    {
+      "id": 2,
+      "name": "HTML5",
+      "category": "frontend",
+      "icon": "fab fa-html5",
+      "level": "Advanced"
+    },
+    {
+      "id": 3,
+      "name": "CSS3",
+      "category": "frontend",
+      "icon": "fab fa-css3-alt",
+      "level": "Advanced"
+    },
+    {
+      "id": 4,
+      "name": "JavaScript",
+      "category": "frontend",
+      "icon": "fab fa-js-square",
+      "level": "Advanced"
+    },
+    {
+      "id": 5,
+      "name": "Node.js",
+      "category": "backend",
+      "icon": "fab fa-node-js",
+      "level": "Advanced"
+    },
+    {
+      "id": 6,
+      "name": "Express.js",
+      "category": "backend",
+      "icon": "fas fa-server",
+      "level": "Advanced"
+    },
+    {
+      "id": 7,
+      "name": "MongoDB",
+      "category": "backend",
+      "icon": "fab fa-leaf",
+      "level": "Advanced"
+    },
+    {
+      "id": 8,
+      "name": "Git/GitHub",
+      "category": "tools",
+      "icon": "fab fa-github",
+      "level": "Advanced"
+    },
+    {
+      "id": 9,
+      "name": "REST APIs",
+      "category": "tools",
+      "icon": "fas fa-terminal",
+      "level": "Advanced"
+    },
+    {
+      "id": 10,
+      "name": "SQL",
+      "category": "tools",
+      "icon": "fas fa-database",
+      "level": "Intermediate"
+    },
+    {
+      "id": 11,
+      "name": "UI/UX Design",
+      "category": "frontend",
+      "icon": "fas fa-palette",
+      "level": "Intermediate"
+    },
+    {
+      "id": 12,
+      "name": "Version Control",
+      "category": "tools",
+      "icon": "fas fa-code-branch",
+      "level": "Advanced"
+    }
+  ]
+}

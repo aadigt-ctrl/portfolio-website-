@@ -1,0 +1,28 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "Working with Adithya was an absolute pleasure. His attention to detail and technical expertise transformed our project into something exceptional. Highly recommended!",
+      "author": "Alex Brown",
+      "role": "Product Manager",
+      "avatar": "AB",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "text": "Exceptional problem solver with great communication skills. Adithya delivered the MERN application ahead of schedule with zero bugs. A true professional!",
+      "author": "Sarah Patel",
+      "role": "CEO, TechStartup",
+      "avatar": "SP",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "text": "Adithya's expertise in full-stack development is outstanding. He not only codes, but also provides valuable insights for scaling our application. Best investment we made!",
+      "author": "Mike Kumar",
+      "role": "Founder, WebSolutions",
+      "avatar": "MK",
+      "rating": 5
+    }
+  ]
+}

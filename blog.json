@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "Mastering React Hooks: From Basics to Advanced Patterns",
+      "date": "Apr 15, 2024",
+      "category": "React",
+      "excerpt": "Dive deep into React Hooks and learn how to write cleaner, more efficient functional components. Discover advanced patterns and best practices for production applications.",
+      "icon": "fas fa-code",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "Optimizing MongoDB Performance for Large-Scale Applications",
+      "date": "Apr 10, 2024",
+      "category": "Database",
+      "excerpt": "Learn proven strategies to optimize MongoDB queries, implement indexing, and design efficient database schemas for high-performance applications.",
+      "icon": "fas fa-database",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "title": "Building Scalable Node.js Applications with Best Practices",
+      "date": "Apr 5, 2024",
+      "category": "Node.js",
+      "excerpt": "Explore essential patterns and best practices for building scalable Node.js backends. Learn about middleware, error handling, and architectural patterns for enterprise apps.",
+      "icon": "fas fa-rocket",
+      "link": "#"
+    },
+    {
+      "id": 4,
+      "title": "CSS Grid vs Flexbox: When and How to Use Each",
+      "date": "Mar 28, 2024",
+      "category": "CSS",
+      "excerpt": "Understand the differences between CSS Grid and Flexbox. Master when to use each layout system and how to combine them for perfect responsive designs.",
+      "icon": "fas fa-paint-brush",
+      "link": "#"
+    },
+    {
+      "id": 5,
+      "title": "Web Security Best Practices for MERN Stack Applications",
+      "date": "Mar 20, 2024",
+      "category": "Security",
+      "excerpt": "Learn critical security practices for protecting your MERN applications. Cover authentication, authorization, data validation, and protecting against common vulnerabilities.",
+      "icon": "fas fa-lock",
+      "link": "#"
+    },
+    {
+      "id": 6,
+      "title": "Responsive Web Design: Mobile-First Approach Explained",
+      "date": "Mar 15, 2024",
+      "category": "Design",
+      "excerpt": "Master the mobile-first approach to responsive design. Learn CSS media queries, flexible layouts, and techniques for creating seamless experiences across all devices.",
+      "icon": "fas fa-mobile-alt",
+      "link": "#"
+    }
+  ]
+}
